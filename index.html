@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Loading...</title>
+<style>
+    body {
+        background-color: black;
+        color: red;
+        font-family: monospace;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+    }
+    .hidden {
+        display: none;
+    }
+    .birthday {
+        color: gold;
+        font-size: 32px;
+        animation: glow 1s infinite alternate;
+    }
+    @keyframes glow {
+        from { text-shadow: 0 0 10px gold; }
+        to { text-shadow: 0 0 30px orange; }
+    }
+</style>
+</head>
+<body>
+
+<div id="hack">
+    ⚠️ Your phone is being hacked... <br><br>
+    Accessing data...<br>
+    Installing virus...
+</div>
+
+<div id="birthday" class="hidden birthday">
+    🎉🎂 Happy Birthday Annayya 🎂🎉 <br><br>
+    💖 Love you so much 💖
+</div>
+
+<script>
+    setTimeout(() => {
+        document.getElementById("hack").classList.add("hidden");
+        document.getElementById("birthday").classList.remove("hidden");
+    }, 30000);
+</script>
+
+</body>
+</html>
